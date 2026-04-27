@@ -2,6 +2,6 @@
 using namespace std;
 
 int main() {
-    cout << "Hello CI"
+    cout << "Hello CI";
     return 0;
 }
